@@ -1,0 +1,19 @@
+------------------------------------------
+            ELITE AUTOCARE                
+        PREMIUM VEHICLE SERVICE           
+------------------------------------------
+BILL NO: 2                    DATE: 2026-04-24
+CUSTOMER: SAM
+CONTACT: 1234567890
+------------------------------------------
+DESCRIPTION               DETAILS        
+----------------------------------------
+Vehicle Type              Two Wheeler    
+Service Performed         Full Body Wash 
+Appointed Slot            02:00 PM - 04:00 PM
+Payment Method            UPI            
+----------------------------------------
+TOTAL AMOUNT PAID         INR 4000.00
+------------------------------------------
+         THANK YOU - VISIT AGAIN!         
+------------------------------------------

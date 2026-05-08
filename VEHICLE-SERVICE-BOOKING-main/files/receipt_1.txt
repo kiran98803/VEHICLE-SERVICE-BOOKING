@@ -1,0 +1,19 @@
+------------------------------------------
+            ELITE AUTOCARE                
+        PREMIUM VEHICLE SERVICE           
+------------------------------------------
+BILL NO: 1                    DATE: 2026-04-24
+CUSTOMER: JOHN
+CONTACT: 1234567890
+------------------------------------------
+DESCRIPTION               DETAILS        
+----------------------------------------
+Vehicle Type              Four Wheeler   
+Service Performed         Oil & Filter Change
+Appointed Slot            11:00 AM - 01:00 PM
+Payment Method            Cash           
+----------------------------------------
+TOTAL AMOUNT PAID         INR 5000.00
+------------------------------------------
+         THANK YOU - VISIT AGAIN!         
+------------------------------------------
